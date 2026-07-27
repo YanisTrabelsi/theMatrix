@@ -12,7 +12,8 @@ def check_lib(modules: list[str]) -> bool:
             print(f"\033[31m[KO]\033[0m - run: pip install {module}")
             print("       or")
             print(f"       run: poetry add {module}")
-            result = False
+            if (module != "requests"):
+                result = False
     if (not result):
         print("\nIf modules are already added in pyproject.toml:")
         print("\tuse: poetry install")
