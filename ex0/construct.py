@@ -22,5 +22,7 @@ if (__name__ == "__main__"):
             print("Virtual Environment: "
                   f"{os.path.basename(envpath)}")
             print("SUCCESS: You’re in an isolated environment!")
-            print("Safe to install packages without affecting the global system.")
-            print(f"\nPackage installation path: {sys.prefix}/lib/python3.11/site-packages")
+            print("Safe to install packages without"
+                  "affecting the global system.")
+            print("\nPackage installation path:"
+                  f"{sys.prefix}/lib/python3.11/site-packages")
